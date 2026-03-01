@@ -1,0 +1,10 @@
+# Antigravity 配置文件
+# 以下目录不纳入版本控制
+brain/
+context_state/
+conversations/
+implicit/
+scratch/
+playground/
+installation_id
+mcp_config.json
